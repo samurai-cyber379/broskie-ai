@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090711">
+<title>BROSKIE AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand-mark">B<span>AI</span></div>
+    <div><div class="brand">BROSKIE AI</div><div class="tagline">YOUR HORROR CONTENT ENGINE</div></div>
+    <div class="status"><i></i> OFFLINE READY</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">AUTONOMOUS CONTENT STUDIO</div>
+      <h1>Deine nächste<br><em>Horror-Story.</em></h1>
+      <p>Idee rein. Gänsehaut raus. Erstelle Horror-Skripte direkt auf deinem Handy – ohne Abo.</p>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="panel controls">
+      <div class="section-head"><span class="step">01</span><div><h2>Produktion starten</h2><p>Wähle deinen Horror-Stil</p></div></div>
+      <label for="genre">STORY-TYP</label>
+      <select id="genre">
+        <option value="creepypasta">Creepypasta / Internet-Horror</option>
+        <option value="paranormal">Paranormal / Geister</option>
+        <option value="psychological">Psychologischer Horror</option>
+        <option value="mystery">Unheimliches Mystery</option>
+        <option value="analog">Analog Horror</option>
+      </select>
+      <label for="duration">VIDEO-LÄNGE</label>
+      <select id="duration">
+        <option value="30">Ca. 30 Sekunden</option>
+        <option value="60" selected>Ca. 60 Sekunden</option>
+        <option value="90">Ca. 90 Sekunden</option>
+      </select>
+      <label for="topic">OPTIONALES THEMA</label>
+      <input id="topic" maxlength="90" placeholder="z. B. Eine Stimme aus dem Keller">
+      <button id="generate" class="primary"><span>▶</span> HORROR-STORY GENERIEREN</button>
+      <p class="fineprint">Die kostenlose Basisversion erstellt Inhalte lokal auf deinem Gerät. Keine Anmeldung nötig.</p>
+    </section>
+
+    <section id="result" class="panel result hidden">
+      <div class="section-head"><span class="step">02</span><div><h2>Dein Skript</h2><p id="resultMeta">Bereit für die Produktion</p></div></div>
+      <div class="story-title" id="storyTitle"></div>
+      <div class="hook" id="storyHook"></div>
+      <div id="scenes" class="scenes"></div>
+      <div class="actions">
+        <button id="copy" class="secondary">KOPIEREN</button>
+        <button id="speak" class="secondary">▶ VORLESEN</button>
+        <button id="stop" class="secondary">■ STOPP</button>
+        <button id="download" class="secondary">↓ TXT SPEICHERN</button>
+      </div>
+    </section>
+
+    <section class="panel tools">
+      <div class="section-head"><span class="step">03</span><div><h2>Creator-Werkzeuge</h2><p>Für deinen nächsten Upload</p></div></div>
+      <div class="tool-grid">
+        <div class="tool-card"><b>#</b><strong>Hashtag-Ideen</strong><small>Passende Tags zum Skript</small><button id="hashtags">ERSTELLEN</button></div>
+        <div class="tool-card"><b>✦</b><strong>Video-Beschreibung</strong><small>Hook und Caption erstellen</small><button id="caption">ERSTELLEN</button></div>
+      </div>
+      <div id="extras" class="extras hidden"></div>
+    </section>
+  </main>
+  <footer><span>BROSKIE AI</span> · BUILD 1.0 · MADE FOR CREATORS</footer>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

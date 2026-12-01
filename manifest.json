@@ -1,0 +1,10 @@
+{
+  "name": "BROSKIE AI",
+  "short_name": "BROSKIE AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090711",
+  "theme_color": "#090711",
+  "description": "Kostenloser Horror-Content Creator für Android",
+  "icons": []
+}
